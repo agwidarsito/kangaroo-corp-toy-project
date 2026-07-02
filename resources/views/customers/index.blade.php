@@ -68,8 +68,10 @@
                 @empty
                     <tr>
                         <td colspan="6" class="px-6 py-12 text-center text-sm text-gray-500">
-                            No customers found.
-                            <a href="{{ route('customers.create') }}" class="text-indigo-600 hover:text-indigo-900">Add your first customer.</a>
+                            <p class="mb-4">No customers found.</p>
+                            <a href="{{ route('customers.create') }}" class="inline-flex items-center gap-1 px-4 py-2 bg-indigo-600 text-white text-sm font-medium rounded-md hover:bg-indigo-700">
+                                <span aria-hidden="true">+</span> Add Customer
+                            </a>
                         </td>
                     </tr>
                 @endforelse
